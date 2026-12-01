@@ -94,11 +94,11 @@ function AboutPage() {
         <div className="txt-label-nav text-primary mb-3">Why we exist</div>
         <h2 className="txt-primary-headline text-primary mb-8 text-3xl md:text-4xl">Our vision & mission</h2>
         <div className="grid md:grid-cols-2 gap-6">
-          <div className="border border-outline-variant rounded p-8 bg-surface-container-lowest">
+          <div className="border border-outline-variant rounded p-8 bg-surface">
             <div className="txt-label-nav text-primary mb-3">Vision</div>
             <p className="txt-body text-xl md:text-2xl leading-snug text-primary">To help companies continuously improve, adapt and prosper.</p>
           </div>
-          <div className="border border-outline-variant rounded p-8 bg-surface-container-lowest">
+          <div className="border border-outline-variant rounded p-8 bg-surface">
             <div className="txt-label-nav text-primary mb-3">Mission</div>
             <p className="txt-body text-lg md:text-xl leading-relaxed text-primary">To equip organisations and their people with a proven improvement method, embedded in an intelligent agent, so they solve the right problems, deliver results at scale and keep the knowledge in the business.</p>
           </div>
@@ -130,7 +130,7 @@ function AboutPage() {
         <p className="txt-body mb-8 max-w-2xl">We work with organisations that share our belief that operational excellence should be accessible to everyone.</p>
         <div className="grid md:grid-cols-2 gap-6">
           {partners.map((p) => (
-            <div key={p.name} className="border border-outline-variant rounded p-6 bg-surface-container-lowest">
+            <div key={p.name} className="border border-outline-variant rounded p-6 bg-surface">
               <div className="font-semibold text-primary text-lg mb-1">{p.name}</div>
               <div className="text-sm text-on-surface-variant mb-3">{p.role}</div>
               <p className="txt-body text-sm">{p.desc}</p>

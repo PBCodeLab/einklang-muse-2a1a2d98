@@ -105,7 +105,7 @@ function SiteHeader() {
 
 function SiteFooter() {
   return (
-    <footer className="border-t border-outline-variant bg-surface-container-lowest mt-0">
+    <footer className="border-t border-outline-variant bg-background mt-0">
       <div className="max-w-7xl mx-auto px-6 lg:px-10 py-16 grid md:grid-cols-3 gap-10">
         <div>
           <div className="flex items-center gap-2 mb-4">

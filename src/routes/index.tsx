@@ -74,7 +74,7 @@ function Index() {
       </section>
 
       {/* Transformation */}
-      <section className="bg-surface-container-lowest py-28">
+      <section className="bg-background py-28">
         <div className={MAX}>
           <div className="max-w-5xl mb-20">
             <div className="txt-label-nav text-primary mb-4">THE PROBLEM AND SOLUTION</div>
@@ -165,7 +165,7 @@ function Index() {
       </section>
 
       {/* Proven results */}
-      <section className="py-28 bg-surface-container-low border-t border-outline-variant">
+      <section className="py-28 bg-background border-t border-outline-variant">
         <div className={MAX}>
           <div className="max-w-5xl mb-16">
             <div className="txt-label-nav text-primary mb-4">Proven Results</div>
@@ -210,7 +210,7 @@ Three years co-developing OE programmes across the Swiss industrial ecosystem.</
       </section>
 
       {/* Book */}
-      <section className="border-t border-outline-variant bg-surface-container-lowest">
+      <section className="border-t border-outline-variant bg-background">
         <div className={MAX}>
           <Button asChild variant="ghost" className="group h-auto w-full justify-start whitespace-normal rounded-none px-0 py-6 text-left text-primary hover:bg-transparent">
             <Link to="/letter" className="flex gap-5 md:gap-7">
@@ -257,7 +257,7 @@ Three years co-developing OE programmes across the Swiss industrial ecosystem.</
       </section>
 
       {/* Final CTA */}
-      <section className="bg-surface-container-low py-28 border-t border-outline-variant text-center">
+      <section className="bg-background py-28 border-t border-outline-variant text-center">
         <div className="max-w-3xl mx-auto px-6">
           <h2 className="txt-primary-headline text-primary mb-8 text-3xl md:text-4xl">
             Scale operational excellence across your organisation.<br />

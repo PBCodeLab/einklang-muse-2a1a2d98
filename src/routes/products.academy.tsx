@@ -59,7 +59,7 @@ function AcademyPage() {
         </dl>
       </section>
 
-      <section className="bg-surface-container-lowest py-24 border-t border-outline-variant">
+      <section className="bg-background py-24 border-t border-outline-variant">
         <div className={MAX}>
           <div className="max-w-2xl mb-14">
             <div className="txt-label-nav text-primary mb-4">Certification programmes</div>
@@ -121,7 +121,7 @@ function AcademyPage() {
         </div>
       </section>
 
-      <section className="py-24 bg-surface-container-low border-t border-outline-variant">
+      <section className="py-24 bg-background border-t border-outline-variant">
         <div className={MAX}>
           <div className="max-w-2xl mb-14">
             <div className="txt-label-nav text-primary mb-4">What you receive</div>
@@ -139,7 +139,7 @@ function AcademyPage() {
         </div>
       </section>
 
-      <section className="bg-surface-container-lowest py-24 border-t border-outline-variant text-center">
+      <section className="bg-background py-24 border-t border-outline-variant text-center">
         <div className="max-w-3xl mx-auto px-6">
           <h2 className="txt-primary-headline text-primary mb-6 text-3xl md:text-4xl">
             Ready to build AI-Native OE capability in your organisation?

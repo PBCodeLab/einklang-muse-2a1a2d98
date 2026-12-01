@@ -67,7 +67,7 @@ function BookPage() {
         </div>
       </section>
 
-      <section className="border-t border-outline-variant bg-surface-container-lowest py-12 md:py-16">
+      <section className="border-t border-outline-variant bg-background py-12 md:py-16">
         <div className="max-w-7xl mx-auto px-6 lg:px-10 grid md:grid-cols-12 gap-6 md:gap-16">
           <h2 className="txt-section-title text-primary tracking-normal md:col-span-4">Why we wrote it</h2>
           <p className="txt-body md:col-span-8 max-w-3xl">

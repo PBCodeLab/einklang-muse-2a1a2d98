@@ -150,7 +150,7 @@ function AgentPage() {
         <div className="txt-label-nav text-on-surface-variant">Microsoft Teams &amp; Copilot · EU GDPR · Swiss data protection</div>
       </section>
 
-      <section className="bg-surface-container-lowest py-24 border-t border-outline-variant">
+      <section className="bg-background py-24 border-t border-outline-variant">
         <div className={MAX}>
           <div className="max-w-2xl mb-14">
             <div className="txt-label-nav text-primary mb-4">What it does</div>
@@ -188,7 +188,7 @@ function AgentPage() {
         </div>
       </section>
 
-      <section id="pricing" className="py-24 bg-surface-container-low border-t border-outline-variant scroll-mt-24">
+      <section id="pricing" className="py-24 bg-background border-t border-outline-variant scroll-mt-24">
         <div className={MAX}>
           <div className="max-w-2xl mb-14">
             <div className="txt-label-nav text-primary mb-4">Pricing</div>
@@ -222,7 +222,7 @@ function AgentPage() {
         </div>
       </section>
 
-      <section className="py-24 bg-surface-container-lowest border-t border-outline-variant">
+      <section className="py-24 bg-background border-t border-outline-variant">
         <div className={MAX}>
           <div className="max-w-2xl mb-14">
             <div className="txt-label-nav text-primary mb-4">Common questions</div>
@@ -239,7 +239,7 @@ function AgentPage() {
         </div>
       </section>
 
-      <section className="bg-surface-container-low py-24 border-t border-outline-variant text-center">
+      <section className="bg-background py-24 border-t border-outline-variant text-center">
         <div className="max-w-3xl mx-auto px-6">
           <h2 className="txt-primary-headline text-primary mb-6 text-3xl md:text-4xl">
             Ready to see the Einklang Agent in your environment?
